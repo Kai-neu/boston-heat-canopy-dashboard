@@ -1,0 +1,1 @@
+PPT-aligned Boston dashboard. Five pages; Area Comparison removed. No download buttons. Published-data priority flags computed from final CSV using bottom-quartile canopy and top-quartile published heat; validated against PPT 93 / 68,849 / 63 / 68,637 / 81. Upload all files to the same GitHub repository paths.
