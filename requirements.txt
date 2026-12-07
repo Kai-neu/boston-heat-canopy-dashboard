@@ -1,8 +1,10 @@
-
-from pathlib import Path
-
-BASE = Path("/content/drive/MyDrive/Boston_Heat_Dashboard")
-
-for path in sorted(BASE.rglob("*")):
-    if path.is_file():
-        print(path.relative_to(BASE))
+streamlit
+pandas
+numpy
+geopandas
+folium
+branca
+plotly
+matplotlib
+shapely
+pyproj
