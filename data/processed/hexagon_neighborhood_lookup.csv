@@ -1,0 +1,683 @@
+hex_id,neighborhood,assignment_method,location_label
+A-24,West Roxbury,centroid,West Roxbury · A-24
+A-25,West Roxbury,centroid,West Roxbury · A-25
+AA-10,South Boston Waterfront,centroid,South Boston Waterfront · AA-10
+AA-11,South Boston Waterfront,centroid,South Boston Waterfront · AA-11
+AA-12,South Boston Waterfront,centroid,South Boston Waterfront · AA-12
+AA-13,South Boston Waterfront,centroid,South Boston Waterfront · AA-13
+AA-14,South Boston,centroid,South Boston · AA-14
+AA-15,South Boston,centroid,South Boston · AA-15
+AA-16,Dorchester,centroid,Dorchester · AA-16
+AA-17,Dorchester,centroid,Dorchester · AA-17
+AA-18,Dorchester,centroid,Dorchester · AA-18
+AA-19,Dorchester,centroid,Dorchester · AA-19
+AA-20,Dorchester,centroid,Dorchester · AA-20
+AA-21,Dorchester,centroid,Dorchester · AA-21
+AA-22,Dorchester,centroid,Dorchester · AA-22
+AA-23,Dorchester,centroid,Dorchester · AA-23
+AA-24,Dorchester,centroid,Dorchester · AA-24
+AA-25,Dorchester,centroid,Dorchester · AA-25
+AA-26,Dorchester,centroid,Dorchester · AA-26
+AA-4,East Boston,centroid,East Boston · AA-4
+AA-5,East Boston,centroid,East Boston · AA-5
+AA-6,East Boston,centroid,East Boston · AA-6
+AA-7,East Boston,centroid,East Boston · AA-7
+AA-8,East Boston,centroid,East Boston · AA-8
+AB-11,South Boston Waterfront,largest_overlap,South Boston Waterfront · AB-11
+AB-12,South Boston Waterfront,centroid,South Boston Waterfront · AB-12
+AB-13,South Boston,centroid,South Boston · AB-13
+AB-14,South Boston,centroid,South Boston · AB-14
+AB-15,South Boston,centroid,South Boston · AB-15
+AB-16,South Boston,centroid,South Boston · AB-16
+AB-17,Dorchester,centroid,Dorchester · AB-17
+AB-18,Dorchester,centroid,Dorchester · AB-18
+AB-19,Dorchester,centroid,Dorchester · AB-19
+AB-23,Dorchester,centroid,Dorchester · AB-23
+AB-24,Dorchester,centroid,Dorchester · AB-24
+AB-25,Dorchester,centroid,Dorchester · AB-25
+AB-26,Dorchester,centroid,Dorchester · AB-26
+AB-4,East Boston,centroid,East Boston · AB-4
+AB-5,East Boston,centroid,East Boston · AB-5
+AB-6,East Boston,centroid,East Boston · AB-6
+AB-7,East Boston,centroid,East Boston · AB-7
+AB-8,East Boston,centroid,East Boston · AB-8
+AB-9,East Boston,largest_overlap,East Boston · AB-9
+AC-10,South Boston Waterfront,centroid,South Boston Waterfront · AC-10
+AC-11,South Boston Waterfront,centroid,South Boston Waterfront · AC-11
+AC-12,South Boston Waterfront,centroid,South Boston Waterfront · AC-12
+AC-13,South Boston,centroid,South Boston · AC-13
+AC-14,South Boston,centroid,South Boston · AC-14
+AC-15,South Boston,centroid,South Boston · AC-15
+AC-18,Dorchester,centroid,Dorchester · AC-18
+AC-19,Dorchester,centroid,Dorchester · AC-19
+AC-4,East Boston,centroid,East Boston · AC-4
+AC-5,East Boston,centroid,East Boston · AC-5
+AC-6,East Boston,centroid,East Boston · AC-6
+AC-7,East Boston,centroid,East Boston · AC-7
+AC-8,East Boston,centroid,East Boston · AC-8
+AC-9,East Boston,centroid,East Boston · AC-9
+AD-10,East Boston,centroid,East Boston · AD-10
+AD-11,South Boston Waterfront,centroid,South Boston Waterfront · AD-11
+AD-12,South Boston Waterfront,centroid,South Boston Waterfront · AD-12
+AD-13,South Boston,centroid,South Boston · AD-13
+AD-14,South Boston,centroid,South Boston · AD-14
+AD-15,South Boston,centroid,South Boston · AD-15
+AD-4,East Boston,centroid,East Boston · AD-4
+AD-5,East Boston,centroid,East Boston · AD-5
+AD-6,East Boston,centroid,East Boston · AD-6
+AD-7,East Boston,centroid,East Boston · AD-7
+AD-8,East Boston,centroid,East Boston · AD-8
+AD-9,East Boston,centroid,East Boston · AD-9
+AE-10,East Boston,centroid,East Boston · AE-10
+AE-11,South Boston Waterfront,centroid,South Boston Waterfront · AE-11
+AE-12,South Boston Waterfront,largest_overlap,South Boston Waterfront · AE-12
+AE-13,South Boston,centroid,South Boston · AE-13
+AE-14,South Boston,largest_overlap,South Boston · AE-14
+AE-3,East Boston,centroid,East Boston · AE-3
+AE-4,East Boston,centroid,East Boston · AE-4
+AE-5,East Boston,centroid,East Boston · AE-5
+AE-6,East Boston,centroid,East Boston · AE-6
+AE-7,East Boston,centroid,East Boston · AE-7
+AE-8,East Boston,centroid,East Boston · AE-8
+AE-9,East Boston,centroid,East Boston · AE-9
+AF-10,East Boston,centroid,East Boston · AF-10
+AF-11,East Boston,centroid,East Boston · AF-11
+AF-13,South Boston,centroid,South Boston · AF-13
+AF-14,South Boston,largest_overlap,South Boston · AF-14
+AF-15,South Boston,largest_overlap,South Boston · AF-15
+AF-18,Harbor Islands,centroid,Harbor Islands · AF-18
+AF-19,Harbor Islands,centroid,Harbor Islands · AF-19
+AF-2,East Boston,centroid,East Boston · AF-2
+AF-20,Harbor Islands,centroid,Harbor Islands · AF-20
+AF-3,East Boston,centroid,East Boston · AF-3
+AF-4,East Boston,centroid,East Boston · AF-4
+AF-5,East Boston,centroid,East Boston · AF-5
+AF-6,East Boston,centroid,East Boston · AF-6
+AF-7,East Boston,centroid,East Boston · AF-7
+AF-8,East Boston,centroid,East Boston · AF-8
+AF-9,East Boston,centroid,East Boston · AF-9
+AG-1,East Boston,centroid,East Boston · AG-1
+AG-10,East Boston,centroid,East Boston · AG-10
+AG-11,East Boston,centroid,East Boston · AG-11
+AG-13,South Boston,centroid,South Boston · AG-13
+AG-14,South Boston,largest_overlap,South Boston · AG-14
+AG-17,Harbor Islands,centroid,Harbor Islands · AG-17
+AG-18,Harbor Islands,centroid,Harbor Islands · AG-18
+AG-19,Harbor Islands,centroid,Harbor Islands · AG-19
+AG-2,East Boston,centroid,East Boston · AG-2
+AG-3,East Boston,centroid,East Boston · AG-3
+AG-4,East Boston,centroid,East Boston · AG-4
+AG-5,East Boston,centroid,East Boston · AG-5
+AG-6,East Boston,centroid,East Boston · AG-6
+AG-7,East Boston,centroid,East Boston · AG-7
+AG-8,East Boston,centroid,East Boston · AG-8
+AG-9,East Boston,centroid,East Boston · AG-9
+AH-10,East Boston,centroid,East Boston · AH-10
+AH-11,East Boston,centroid,East Boston · AH-11
+AH-12,East Boston,centroid,East Boston · AH-12
+AH-17,Harbor Islands,centroid,Harbor Islands · AH-17
+AH-18,Harbor Islands,centroid,Harbor Islands · AH-18
+AH-2,East Boston,centroid,East Boston · AH-2
+AH-3,East Boston,centroid,East Boston · AH-3
+AH-4,East Boston,centroid,East Boston · AH-4
+AH-5,East Boston,centroid,East Boston · AH-5
+AH-6,East Boston,largest_overlap,East Boston · AH-6
+AH-8,East Boston,centroid,East Boston · AH-8
+AH-9,East Boston,centroid,East Boston · AH-9
+AI-1,East Boston,centroid,East Boston · AI-1
+AI-10,East Boston,centroid,East Boston · AI-10
+AI-17,Harbor Islands,centroid,Harbor Islands · AI-17
+AI-2,East Boston,centroid,East Boston · AI-2
+AI-3,East Boston,centroid,East Boston · AI-3
+AI-4,East Boston,centroid,East Boston · AI-4
+AI-5,East Boston,centroid,East Boston · AI-5
+AI-8,East Boston,centroid,East Boston · AI-8
+AI-9,East Boston,centroid,East Boston · AI-9
+AJ-10,East Boston,centroid,East Boston · AJ-10
+AJ-16,Harbor Islands,centroid,Harbor Islands · AJ-16
+AJ-2,East Boston,largest_overlap,East Boston · AJ-2
+AJ-3,East Boston,centroid,East Boston · AJ-3
+AJ-4,East Boston,largest_overlap,East Boston · AJ-4
+AJ-5,East Boston,centroid,East Boston · AJ-5
+AJ-9,East Boston,centroid,East Boston · AJ-9
+AK-10,East Boston,centroid,East Boston · AK-10
+AK-15,Harbor Islands,centroid,Harbor Islands · AK-15
+AK-16,Harbor Islands,centroid,Harbor Islands · AK-16
+AK-17,Harbor Islands,centroid,Harbor Islands · AK-17
+AK-2,East Boston,centroid,East Boston · AK-2
+AK-3,East Boston,centroid,East Boston · AK-3
+AK-8,East Boston,centroid,East Boston · AK-8
+AK-9,East Boston,centroid,East Boston · AK-9
+AL-16,Harbor Islands,centroid,Harbor Islands · AL-16
+AL-17,Harbor Islands,centroid,Harbor Islands · AL-17
+AM-19,Harbor Islands,centroid,Harbor Islands · AM-19
+AN-10,Harbor Islands,centroid,Harbor Islands · AN-10
+AN-17,Harbor Islands,centroid,Harbor Islands · AN-17
+AN-18,Harbor Islands,centroid,Harbor Islands · AN-18
+AN-19,Harbor Islands,centroid,Harbor Islands · AN-19
+AO-10,Harbor Islands,centroid,Harbor Islands · AO-10
+AO-11,Harbor Islands,largest_overlap,Harbor Islands · AO-11
+AO-16,Harbor Islands,centroid,Harbor Islands · AO-16
+AO-17,Harbor Islands,centroid,Harbor Islands · AO-17
+AO-18,Harbor Islands,centroid,Harbor Islands · AO-18
+AO-9,Harbor Islands,centroid,Harbor Islands · AO-9
+AP-10,Harbor Islands,centroid,Harbor Islands · AP-10
+AP-11,Harbor Islands,centroid,Harbor Islands · AP-11
+AP-12,Harbor Islands,centroid,Harbor Islands · AP-12
+AP-15,Harbor Islands,centroid,Harbor Islands · AP-15
+AP-16,Harbor Islands,centroid,Harbor Islands · AP-16
+AP-17,Harbor Islands,centroid,Harbor Islands · AP-17
+AP-19,Harbor Islands,largest_overlap,Harbor Islands · AP-19
+AQ-10,Harbor Islands,centroid,Harbor Islands · AQ-10
+AQ-11,Harbor Islands,centroid,Harbor Islands · AQ-11
+AQ-12,Harbor Islands,centroid,Harbor Islands · AQ-12
+AQ-15,Harbor Islands,centroid,Harbor Islands · AQ-15
+AQ-18,Harbor Islands,centroid,Harbor Islands · AQ-18
+AQ-19,Harbor Islands,centroid,Harbor Islands · AQ-19
+AR-19,Harbor Islands,centroid,Harbor Islands · AR-19
+AS-15,Harbor Islands,centroid,Harbor Islands · AS-15
+AS-16,Harbor Islands,centroid,Harbor Islands · AS-16
+AT-16,Harbor Islands,centroid,Harbor Islands · AT-16
+AU-14,Harbor Islands,centroid,Harbor Islands · AU-14
+AU-15,Harbor Islands,centroid,Harbor Islands · AU-15
+AU-16,Harbor Islands,centroid,Harbor Islands · AU-16
+AU-17,Harbor Islands,centroid,Harbor Islands · AU-17
+AV-15,Harbor Islands,centroid,Harbor Islands · AV-15
+AV-16,Harbor Islands,centroid,Harbor Islands · AV-16
+AV-17,Harbor Islands,centroid,Harbor Islands · AV-17
+AV-18,Harbor Islands,centroid,Harbor Islands · AV-18
+B-24,West Roxbury,centroid,West Roxbury · B-24
+B-25,West Roxbury,centroid,West Roxbury · B-25
+B-26,West Roxbury,centroid,West Roxbury · B-26
+C-22,West Roxbury,centroid,West Roxbury · C-22
+C-23,West Roxbury,centroid,West Roxbury · C-23
+C-24,West Roxbury,centroid,West Roxbury · C-24
+C-25,West Roxbury,centroid,West Roxbury · C-25
+C-26,West Roxbury,centroid,West Roxbury · C-26
+D-10,Brighton,centroid,Brighton · D-10
+D-11,Brighton,centroid,Brighton · D-11
+D-12,Brighton,centroid,Brighton · D-12
+D-22,West Roxbury,centroid,West Roxbury · D-22
+D-23,West Roxbury,centroid,West Roxbury · D-23
+D-24,West Roxbury,centroid,West Roxbury · D-24
+D-25,West Roxbury,centroid,West Roxbury · D-25
+D-26,West Roxbury,centroid,West Roxbury · D-26
+D-27,West Roxbury,centroid,West Roxbury · D-27
+D-28,West Roxbury,centroid,West Roxbury · D-28
+D-29,West Roxbury,centroid,West Roxbury · D-29
+E-10,Brighton,centroid,Brighton · E-10
+E-11,Brighton,centroid,Brighton · E-11
+E-12,Brighton,centroid,Brighton · E-12
+E-13,Brighton,centroid,Brighton · E-13
+E-14,Brighton,centroid,Brighton · E-14
+E-21,West Roxbury,centroid,West Roxbury · E-21
+E-22,West Roxbury,centroid,West Roxbury · E-22
+E-23,West Roxbury,centroid,West Roxbury · E-23
+E-24,West Roxbury,centroid,West Roxbury · E-24
+E-25,West Roxbury,centroid,West Roxbury · E-25
+E-26,West Roxbury,centroid,West Roxbury · E-26
+E-27,West Roxbury,centroid,West Roxbury · E-27
+E-28,West Roxbury,centroid,West Roxbury · E-28
+E-29,West Roxbury,centroid,West Roxbury · E-29
+E-9,Brighton,centroid,Brighton · E-9
+F-10,Brighton,centroid,Brighton · F-10
+F-11,Brighton,centroid,Brighton · F-11
+F-12,Brighton,centroid,Brighton · F-12
+F-13,Brighton,centroid,Brighton · F-13
+F-14,Brighton,centroid,Brighton · F-14
+F-15,Brighton,centroid,Brighton · F-15
+F-21,West Roxbury,centroid,West Roxbury · F-21
+F-22,West Roxbury,centroid,West Roxbury · F-22
+F-23,West Roxbury,centroid,West Roxbury · F-23
+F-24,West Roxbury,centroid,West Roxbury · F-24
+F-25,West Roxbury,centroid,West Roxbury · F-25
+F-26,West Roxbury,centroid,West Roxbury · F-26
+F-27,West Roxbury,centroid,West Roxbury · F-27
+F-28,West Roxbury,centroid,West Roxbury · F-28
+F-29,West Roxbury,centroid,West Roxbury · F-29
+F-30,West Roxbury,centroid,West Roxbury · F-30
+F-9,Brighton,centroid,Brighton · F-9
+G-10,Brighton,centroid,Brighton · G-10
+G-11,Brighton,centroid,Brighton · G-11
+G-12,Brighton,centroid,Brighton · G-12
+G-13,Brighton,centroid,Brighton · G-13
+G-14,Brighton,centroid,Brighton · G-14
+G-15,Brighton,centroid,Brighton · G-15
+G-21,West Roxbury,centroid,West Roxbury · G-21
+G-22,West Roxbury,centroid,West Roxbury · G-22
+G-23,West Roxbury,centroid,West Roxbury · G-23
+G-24,West Roxbury,centroid,West Roxbury · G-24
+G-25,West Roxbury,centroid,West Roxbury · G-25
+G-26,West Roxbury,centroid,West Roxbury · G-26
+G-27,West Roxbury,centroid,West Roxbury · G-27
+G-28,West Roxbury,centroid,West Roxbury · G-28
+G-29,West Roxbury,centroid,West Roxbury · G-29
+G-30,West Roxbury,centroid,West Roxbury · G-30
+G-9,Brighton,centroid,Brighton · G-9
+H-10,Brighton,centroid,Brighton · H-10
+H-11,Brighton,centroid,Brighton · H-11
+H-12,Brighton,centroid,Brighton · H-12
+H-13,Brighton,centroid,Brighton · H-13
+H-14,Brighton,centroid,Brighton · H-14
+H-15,Brighton,centroid,Brighton · H-15
+H-22,West Roxbury,centroid,West Roxbury · H-22
+H-23,West Roxbury,centroid,West Roxbury · H-23
+H-24,West Roxbury,centroid,West Roxbury · H-24
+H-25,West Roxbury,centroid,West Roxbury · H-25
+H-26,West Roxbury,centroid,West Roxbury · H-26
+H-27,West Roxbury,centroid,West Roxbury · H-27
+H-28,West Roxbury,centroid,West Roxbury · H-28
+H-29,West Roxbury,centroid,West Roxbury · H-29
+H-30,West Roxbury,centroid,West Roxbury · H-30
+H-9,Brighton,centroid,Brighton · H-9
+I-10,Brighton,centroid,Brighton · I-10
+I-11,Brighton,centroid,Brighton · I-11
+I-12,Brighton,centroid,Brighton · I-12
+I-13,Brighton,centroid,Brighton · I-13
+I-14,Brighton,centroid,Brighton · I-14
+I-21,West Roxbury,centroid,West Roxbury · I-21
+I-22,West Roxbury,centroid,West Roxbury · I-22
+I-23,West Roxbury,centroid,West Roxbury · I-23
+I-24,Roslindale,centroid,Roslindale · I-24
+I-25,West Roxbury,centroid,West Roxbury · I-25
+I-26,West Roxbury,centroid,West Roxbury · I-26
+I-27,West Roxbury,centroid,West Roxbury · I-27
+I-28,West Roxbury,centroid,West Roxbury · I-28
+I-29,West Roxbury,centroid,West Roxbury · I-29
+I-30,West Roxbury,centroid,West Roxbury · I-30
+I-31,Hyde Park,centroid,Hyde Park · I-31
+I-32,Hyde Park,centroid,Hyde Park · I-32
+I-33,Hyde Park,centroid,Hyde Park · I-33
+I-34,Hyde Park,centroid,Hyde Park · I-34
+I-8,Brighton,centroid,Brighton · I-8
+I-9,Brighton,centroid,Brighton · I-9
+J-10,Brighton,centroid,Brighton · J-10
+J-11,Allston,centroid,Allston · J-11
+J-12,Brighton,centroid,Brighton · J-12
+J-13,Brighton,centroid,Brighton · J-13
+J-21,Jamaica Plain,centroid,Jamaica Plain · J-21
+J-22,West Roxbury,centroid,West Roxbury · J-22
+J-23,West Roxbury,centroid,West Roxbury · J-23
+J-24,Roslindale,centroid,Roslindale · J-24
+J-25,Roslindale,centroid,Roslindale · J-25
+J-26,Roslindale,centroid,Roslindale · J-26
+J-27,Hyde Park,centroid,Hyde Park · J-27
+J-28,Hyde Park,centroid,Hyde Park · J-28
+J-29,Hyde Park,centroid,Hyde Park · J-29
+J-30,West Roxbury,centroid,West Roxbury · J-30
+J-31,Hyde Park,centroid,Hyde Park · J-31
+J-32,Hyde Park,centroid,Hyde Park · J-32
+J-33,Hyde Park,centroid,Hyde Park · J-33
+J-34,Hyde Park,centroid,Hyde Park · J-34
+J-35,Hyde Park,centroid,Hyde Park · J-35
+J-8,Brighton,centroid,Brighton · J-8
+J-9,Brighton,centroid,Brighton · J-9
+K-10,Allston,centroid,Allston · K-10
+K-11,Allston,centroid,Allston · K-11
+K-12,Brighton,centroid,Brighton · K-12
+K-19,Jamaica Plain,centroid,Jamaica Plain · K-19
+K-20,Jamaica Plain,centroid,Jamaica Plain · K-20
+K-21,West Roxbury,centroid,West Roxbury · K-21
+K-22,West Roxbury,centroid,West Roxbury · K-22
+K-23,Roslindale,centroid,Roslindale · K-23
+K-24,Roslindale,centroid,Roslindale · K-24
+K-25,Roslindale,centroid,Roslindale · K-25
+K-26,Roslindale,centroid,Roslindale · K-26
+K-27,Hyde Park,centroid,Hyde Park · K-27
+K-28,Hyde Park,centroid,Hyde Park · K-28
+K-29,Hyde Park,centroid,Hyde Park · K-29
+K-30,Hyde Park,centroid,Hyde Park · K-30
+K-31,Hyde Park,centroid,Hyde Park · K-31
+K-32,Hyde Park,centroid,Hyde Park · K-32
+K-33,Hyde Park,centroid,Hyde Park · K-33
+K-34,Hyde Park,centroid,Hyde Park · K-34
+K-35,Hyde Park,centroid,Hyde Park · K-35
+K-36,Hyde Park,centroid,Hyde Park · K-36
+K-6,Allston,centroid,Allston · K-6
+K-7,Allston,centroid,Allston · K-7
+K-8,Allston,centroid,Allston · K-8
+K-9,Allston,centroid,Allston · K-9
+L-10,Allston,centroid,Allston · L-10
+L-11,Allston,centroid,Allston · L-11
+L-12,Allston,centroid,Allston · L-12
+L-18,Jamaica Plain,centroid,Jamaica Plain · L-18
+L-19,Jamaica Plain,centroid,Jamaica Plain · L-19
+L-20,Jamaica Plain,centroid,Jamaica Plain · L-20
+L-21,Jamaica Plain,centroid,Jamaica Plain · L-21
+L-22,Jamaica Plain,centroid,Jamaica Plain · L-22
+L-23,Jamaica Plain,centroid,Jamaica Plain · L-23
+L-24,Roslindale,centroid,Roslindale · L-24
+L-25,Roslindale,centroid,Roslindale · L-25
+L-26,Roslindale,centroid,Roslindale · L-26
+L-27,Roslindale,centroid,Roslindale · L-27
+L-28,Hyde Park,centroid,Hyde Park · L-28
+L-29,Hyde Park,centroid,Hyde Park · L-29
+L-30,Hyde Park,centroid,Hyde Park · L-30
+L-31,Hyde Park,centroid,Hyde Park · L-31
+L-32,Hyde Park,centroid,Hyde Park · L-32
+L-33,Hyde Park,centroid,Hyde Park · L-33
+L-34,Hyde Park,centroid,Hyde Park · L-34
+L-35,Hyde Park,centroid,Hyde Park · L-35
+L-36,Hyde Park,centroid,Hyde Park · L-36
+L-6,Allston,centroid,Allston · L-6
+L-7,Allston,centroid,Allston · L-7
+L-8,Allston,centroid,Allston · L-8
+L-9,Allston,centroid,Allston · L-9
+M-10,Allston,centroid,Allston · M-10
+M-11,Allston,largest_overlap,Allston · M-11
+M-16,Jamaica Plain,centroid,Jamaica Plain · M-16
+M-17,Jamaica Plain,centroid,Jamaica Plain · M-17
+M-18,Jamaica Plain,centroid,Jamaica Plain · M-18
+M-19,Jamaica Plain,centroid,Jamaica Plain · M-19
+M-20,Jamaica Plain,centroid,Jamaica Plain · M-20
+M-21,Jamaica Plain,centroid,Jamaica Plain · M-21
+M-22,Jamaica Plain,centroid,Jamaica Plain · M-22
+M-23,Roslindale,centroid,Roslindale · M-23
+M-24,Roslindale,centroid,Roslindale · M-24
+M-25,Roslindale,centroid,Roslindale · M-25
+M-26,Roslindale,centroid,Roslindale · M-26
+M-27,Roslindale,centroid,Roslindale · M-27
+M-28,Hyde Park,centroid,Hyde Park · M-28
+M-29,Hyde Park,centroid,Hyde Park · M-29
+M-30,Hyde Park,centroid,Hyde Park · M-30
+M-31,Hyde Park,centroid,Hyde Park · M-31
+M-32,Hyde Park,centroid,Hyde Park · M-32
+M-33,Hyde Park,centroid,Hyde Park · M-33
+M-34,Hyde Park,centroid,Hyde Park · M-34
+M-35,Hyde Park,centroid,Hyde Park · M-35
+M-7,Allston,centroid,Allston · M-7
+M-8,Allston,centroid,Allston · M-8
+M-9,Allston,centroid,Allston · M-9
+N-10,Allston,centroid,Allston · N-10
+N-11,Allston,centroid,Allston · N-11
+N-16,Jamaica Plain,centroid,Jamaica Plain · N-16
+N-17,Jamaica Plain,centroid,Jamaica Plain · N-17
+N-18,Jamaica Plain,centroid,Jamaica Plain · N-18
+N-19,Jamaica Plain,centroid,Jamaica Plain · N-19
+N-20,Jamaica Plain,centroid,Jamaica Plain · N-20
+N-21,Jamaica Plain,centroid,Jamaica Plain · N-21
+N-22,Jamaica Plain,centroid,Jamaica Plain · N-22
+N-23,Jamaica Plain,centroid,Jamaica Plain · N-23
+N-24,Jamaica Plain,centroid,Jamaica Plain · N-24
+N-25,Roslindale,centroid,Roslindale · N-25
+N-26,Roslindale,centroid,Roslindale · N-26
+N-27,Roslindale,centroid,Roslindale · N-27
+N-28,Hyde Park,centroid,Hyde Park · N-28
+N-29,Hyde Park,centroid,Hyde Park · N-29
+N-30,Hyde Park,centroid,Hyde Park · N-30
+N-31,Hyde Park,centroid,Hyde Park · N-31
+N-32,Hyde Park,centroid,Hyde Park · N-32
+N-33,Hyde Park,centroid,Hyde Park · N-33
+N-7,Allston,centroid,Allston · N-7
+N-8,Allston,centroid,Allston · N-8
+N-9,Allston,centroid,Allston · N-9
+O-10,Allston,centroid,Allston · O-10
+O-11,Allston,centroid,Allston · O-11
+O-13,Longwood,centroid,Longwood · O-13
+O-14,Mission Hill,centroid,Mission Hill · O-14
+O-15,Jamaica Plain,centroid,Jamaica Plain · O-15
+O-16,Jamaica Plain,centroid,Jamaica Plain · O-16
+O-17,Jamaica Plain,centroid,Jamaica Plain · O-17
+O-18,Jamaica Plain,centroid,Jamaica Plain · O-18
+O-19,Jamaica Plain,centroid,Jamaica Plain · O-19
+O-20,Jamaica Plain,centroid,Jamaica Plain · O-20
+O-21,Jamaica Plain,centroid,Jamaica Plain · O-21
+O-22,Jamaica Plain,centroid,Jamaica Plain · O-22
+O-23,Jamaica Plain,centroid,Jamaica Plain · O-23
+O-24,Roslindale,centroid,Roslindale · O-24
+O-25,Roslindale,centroid,Roslindale · O-25
+O-26,Roslindale,centroid,Roslindale · O-26
+O-27,Hyde Park,centroid,Hyde Park · O-27
+O-28,Hyde Park,centroid,Hyde Park · O-28
+O-29,Hyde Park,centroid,Hyde Park · O-29
+O-30,Hyde Park,centroid,Hyde Park · O-30
+O-31,Hyde Park,centroid,Hyde Park · O-31
+O-32,Hyde Park,centroid,Hyde Park · O-32
+P-11,Fenway,centroid,Fenway · P-11
+P-12,Fenway,centroid,Fenway · P-12
+P-13,Longwood,centroid,Longwood · P-13
+P-14,Longwood,centroid,Longwood · P-14
+P-15,Mission Hill,centroid,Mission Hill · P-15
+P-16,Mission Hill,centroid,Mission Hill · P-16
+P-17,Jamaica Plain,centroid,Jamaica Plain · P-17
+P-18,Jamaica Plain,centroid,Jamaica Plain · P-18
+P-19,Jamaica Plain,centroid,Jamaica Plain · P-19
+P-20,Jamaica Plain,centroid,Jamaica Plain · P-20
+P-21,Jamaica Plain,centroid,Jamaica Plain · P-21
+P-22,Jamaica Plain,centroid,Jamaica Plain · P-22
+P-23,Jamaica Plain,centroid,Jamaica Plain · P-23
+P-24,Mattapan,centroid,Mattapan · P-24
+P-25,Roslindale,centroid,Roslindale · P-25
+P-26,Mattapan,centroid,Mattapan · P-26
+P-27,Mattapan,centroid,Mattapan · P-27
+P-28,Hyde Park,centroid,Hyde Park · P-28
+P-29,Hyde Park,centroid,Hyde Park · P-29
+P-30,Hyde Park,centroid,Hyde Park · P-30
+P-31,Hyde Park,centroid,Hyde Park · P-31
+P-32,Hyde Park,centroid,Hyde Park · P-32
+Q-10,Fenway,centroid,Fenway · Q-10
+Q-11,Fenway,centroid,Fenway · Q-11
+Q-12,Fenway,centroid,Fenway · Q-12
+Q-13,Longwood,centroid,Longwood · Q-13
+Q-14,Mission Hill,centroid,Mission Hill · Q-14
+Q-15,Mission Hill,centroid,Mission Hill · Q-15
+Q-16,Jamaica Plain,centroid,Jamaica Plain · Q-16
+Q-17,Jamaica Plain,centroid,Jamaica Plain · Q-17
+Q-18,Jamaica Plain,centroid,Jamaica Plain · Q-18
+Q-19,Jamaica Plain,centroid,Jamaica Plain · Q-19
+Q-20,Roxbury,centroid,Roxbury · Q-20
+Q-21,Roxbury,centroid,Roxbury · Q-21
+Q-22,Jamaica Plain,centroid,Jamaica Plain · Q-22
+Q-23,Mattapan,centroid,Mattapan · Q-23
+Q-24,Mattapan,centroid,Mattapan · Q-24
+Q-25,Mattapan,centroid,Mattapan · Q-25
+Q-26,Mattapan,centroid,Mattapan · Q-26
+Q-27,Mattapan,centroid,Mattapan · Q-27
+Q-28,Hyde Park,centroid,Hyde Park · Q-28
+Q-29,Hyde Park,centroid,Hyde Park · Q-29
+R-11,Fenway,centroid,Fenway · R-11
+R-12,Fenway,centroid,Fenway · R-12
+R-13,Fenway,centroid,Fenway · R-13
+R-14,Mission Hill,centroid,Mission Hill · R-14
+R-15,Mission Hill,centroid,Mission Hill · R-15
+R-16,Roxbury,centroid,Roxbury · R-16
+R-17,Roxbury,centroid,Roxbury · R-17
+R-18,Roxbury,centroid,Roxbury · R-18
+R-19,Roxbury,centroid,Roxbury · R-19
+R-20,Roxbury,centroid,Roxbury · R-20
+R-21,Roxbury,centroid,Roxbury · R-21
+R-22,Roxbury,centroid,Roxbury · R-22
+R-23,Roxbury,centroid,Roxbury · R-23
+R-24,Mattapan,centroid,Mattapan · R-24
+R-25,Mattapan,centroid,Mattapan · R-25
+R-26,Mattapan,centroid,Mattapan · R-26
+R-27,Mattapan,centroid,Mattapan · R-27
+R-28,Mattapan,centroid,Mattapan · R-28
+R-29,Mattapan,centroid,Mattapan · R-29
+S-10,Back Bay,centroid,Back Bay · S-10
+S-11,Back Bay,centroid,Back Bay · S-11
+S-12,Fenway,centroid,Fenway · S-12
+S-13,Fenway,centroid,Fenway · S-13
+S-14,Roxbury,centroid,Roxbury · S-14
+S-15,Roxbury,centroid,Roxbury · S-15
+S-16,Roxbury,centroid,Roxbury · S-16
+S-17,Roxbury,centroid,Roxbury · S-17
+S-18,Roxbury,centroid,Roxbury · S-18
+S-19,Roxbury,centroid,Roxbury · S-19
+S-20,Roxbury,centroid,Roxbury · S-20
+S-21,Roxbury,centroid,Roxbury · S-21
+S-22,Dorchester,centroid,Dorchester · S-22
+S-23,Dorchester,centroid,Dorchester · S-23
+S-24,Dorchester,centroid,Dorchester · S-24
+S-25,Mattapan,centroid,Mattapan · S-25
+S-26,Mattapan,centroid,Mattapan · S-26
+S-27,Mattapan,centroid,Mattapan · S-27
+S-28,Mattapan,centroid,Mattapan · S-28
+T-10,Back Bay,centroid,Back Bay · T-10
+T-11,Back Bay,centroid,Back Bay · T-11
+T-12,Back Bay,centroid,Back Bay · T-12
+T-13,Fenway,centroid,Fenway · T-13
+T-14,Roxbury,centroid,Roxbury · T-14
+T-15,Roxbury,centroid,Roxbury · T-15
+T-16,Roxbury,centroid,Roxbury · T-16
+T-17,Roxbury,centroid,Roxbury · T-17
+T-18,Roxbury,centroid,Roxbury · T-18
+T-19,Roxbury,centroid,Roxbury · T-19
+T-20,Dorchester,centroid,Dorchester · T-20
+T-21,Dorchester,centroid,Dorchester · T-21
+T-22,Dorchester,centroid,Dorchester · T-22
+T-23,Dorchester,centroid,Dorchester · T-23
+T-24,Dorchester,centroid,Dorchester · T-24
+T-25,Dorchester,centroid,Dorchester · T-25
+T-26,Mattapan,centroid,Mattapan · T-26
+T-27,Mattapan,centroid,Mattapan · T-27
+T-28,Mattapan,centroid,Mattapan · T-28
+T-5,Charlestown,centroid,Charlestown · T-5
+U-10,Back Bay,centroid,Back Bay · U-10
+U-11,Back Bay,centroid,Back Bay · U-11
+U-12,South End,centroid,South End · U-12
+U-13,South End,centroid,South End · U-13
+U-14,Roxbury,centroid,Roxbury · U-14
+U-15,Roxbury,centroid,Roxbury · U-15
+U-16,Roxbury,centroid,Roxbury · U-16
+U-17,Roxbury,centroid,Roxbury · U-17
+U-18,Roxbury,centroid,Roxbury · U-18
+U-19,Dorchester,centroid,Dorchester · U-19
+U-20,Dorchester,centroid,Dorchester · U-20
+U-21,Dorchester,centroid,Dorchester · U-21
+U-22,Dorchester,centroid,Dorchester · U-22
+U-23,Dorchester,centroid,Dorchester · U-23
+U-24,Dorchester,centroid,Dorchester · U-24
+U-25,Dorchester,centroid,Dorchester · U-25
+U-26,Mattapan,centroid,Mattapan · U-26
+U-27,Mattapan,centroid,Mattapan · U-27
+U-3,Charlestown,centroid,Charlestown · U-3
+U-4,Charlestown,centroid,Charlestown · U-4
+U-5,Charlestown,centroid,Charlestown · U-5
+U-9,Back Bay,largest_overlap,Back Bay · U-9
+V-10,Beacon Hill,centroid,Beacon Hill · V-10
+V-11,Back Bay,centroid,Back Bay · V-11
+V-12,South End,centroid,South End · V-12
+V-13,South End,centroid,South End · V-13
+V-14,South End,centroid,South End · V-14
+V-15,Roxbury,centroid,Roxbury · V-15
+V-16,Roxbury,centroid,Roxbury · V-16
+V-17,Roxbury,centroid,Roxbury · V-17
+V-18,Dorchester,centroid,Dorchester · V-18
+V-19,Dorchester,centroid,Dorchester · V-19
+V-2,Charlestown,centroid,Charlestown · V-2
+V-20,Dorchester,centroid,Dorchester · V-20
+V-21,Dorchester,centroid,Dorchester · V-21
+V-22,Dorchester,centroid,Dorchester · V-22
+V-23,Dorchester,centroid,Dorchester · V-23
+V-24,Dorchester,centroid,Dorchester · V-24
+V-25,Dorchester,centroid,Dorchester · V-25
+V-26,Dorchester,centroid,Dorchester · V-26
+V-27,Mattapan,centroid,Mattapan · V-27
+V-28,Mattapan,centroid,Mattapan · V-28
+V-3,Charlestown,largest_overlap,Charlestown · V-3
+V-4,Charlestown,centroid,Charlestown · V-4
+V-5,Charlestown,centroid,Charlestown · V-5
+V-6,Charlestown,centroid,Charlestown · V-6
+V-7,Charlestown,largest_overlap,Charlestown · V-7
+V-8,West End,largest_overlap,West End · V-8
+V-9,Beacon Hill,centroid,Beacon Hill · V-9
+W-1,Charlestown,centroid,Charlestown · W-1
+W-10,Beacon Hill,centroid,Beacon Hill · W-10
+W-11,Chinatown,centroid,Chinatown · W-11
+W-12,South End,centroid,South End · W-12
+W-13,South End,centroid,South End · W-13
+W-14,South Boston,centroid,South Boston · W-14
+W-15,South Boston,centroid,South Boston · W-15
+W-16,Dorchester,centroid,Dorchester · W-16
+W-17,Dorchester,centroid,Dorchester · W-17
+W-18,Dorchester,centroid,Dorchester · W-18
+W-19,Dorchester,centroid,Dorchester · W-19
+W-2,Charlestown,centroid,Charlestown · W-2
+W-20,Dorchester,centroid,Dorchester · W-20
+W-21,Dorchester,centroid,Dorchester · W-21
+W-22,Dorchester,centroid,Dorchester · W-22
+W-23,Dorchester,centroid,Dorchester · W-23
+W-24,Dorchester,centroid,Dorchester · W-24
+W-25,Dorchester,centroid,Dorchester · W-25
+W-26,Mattapan,centroid,Mattapan · W-26
+W-27,Dorchester,centroid,Dorchester · W-27
+W-3,Charlestown,centroid,Charlestown · W-3
+W-4,Charlestown,centroid,Charlestown · W-4
+W-5,Charlestown,centroid,Charlestown · W-5
+W-6,Charlestown,centroid,Charlestown · W-6
+W-7,West End,centroid,West End · W-7
+W-8,West End,centroid,West End · W-8
+W-9,Beacon Hill,centroid,Beacon Hill · W-9
+X-10,Downtown,centroid,Downtown · X-10
+X-11,Chinatown,centroid,Chinatown · X-11
+X-12,South End,centroid,South End · X-12
+X-13,South Boston,centroid,South Boston · X-13
+X-14,South Boston,centroid,South Boston · X-14
+X-15,South Boston,centroid,South Boston · X-15
+X-16,Dorchester,centroid,Dorchester · X-16
+X-17,Dorchester,centroid,Dorchester · X-17
+X-18,Dorchester,centroid,Dorchester · X-18
+X-19,Dorchester,centroid,Dorchester · X-19
+X-20,Dorchester,centroid,Dorchester · X-20
+X-21,Dorchester,centroid,Dorchester · X-21
+X-22,Dorchester,centroid,Dorchester · X-22
+X-23,Dorchester,centroid,Dorchester · X-23
+X-24,Dorchester,centroid,Dorchester · X-24
+X-25,Dorchester,centroid,Dorchester · X-25
+X-26,Dorchester,centroid,Dorchester · X-26
+X-27,Dorchester,centroid,Dorchester · X-27
+X-28,Dorchester,centroid,Dorchester · X-28
+X-4,Charlestown,largest_overlap,Charlestown · X-4
+X-5,Charlestown,centroid,Charlestown · X-5
+X-6,Charlestown,centroid,Charlestown · X-6
+X-7,Charlestown,centroid,Charlestown · X-7
+X-8,West End,centroid,West End · X-8
+X-9,Downtown,centroid,Downtown · X-9
+Y-10,Downtown,centroid,Downtown · Y-10
+Y-11,Downtown,centroid,Downtown · Y-11
+Y-12,South Boston Waterfront,centroid,South Boston Waterfront · Y-12
+Y-13,South Boston,centroid,South Boston · Y-13
+Y-14,South Boston,centroid,South Boston · Y-14
+Y-15,South Boston,centroid,South Boston · Y-15
+Y-16,Dorchester,centroid,Dorchester · Y-16
+Y-17,Dorchester,centroid,Dorchester · Y-17
+Y-18,Dorchester,centroid,Dorchester · Y-18
+Y-19,Dorchester,centroid,Dorchester · Y-19
+Y-20,Dorchester,centroid,Dorchester · Y-20
+Y-21,Dorchester,centroid,Dorchester · Y-21
+Y-22,Dorchester,centroid,Dorchester · Y-22
+Y-23,Dorchester,centroid,Dorchester · Y-23
+Y-24,Dorchester,centroid,Dorchester · Y-24
+Y-25,Dorchester,centroid,Dorchester · Y-25
+Y-26,Dorchester,centroid,Dorchester · Y-26
+Y-27,Dorchester,centroid,Dorchester · Y-27
+Y-4,Charlestown,centroid,Charlestown · Y-4
+Y-5,Charlestown,centroid,Charlestown · Y-5
+Y-6,Charlestown,largest_overlap,Charlestown · Y-6
+Y-7,North End,centroid,North End · Y-7
+Y-8,North End,centroid,North End · Y-8
+Y-9,Downtown,centroid,Downtown · Y-9
+Z-10,Downtown,centroid,Downtown · Z-10
+Z-11,South Boston Waterfront,centroid,South Boston Waterfront · Z-11
+Z-12,South Boston Waterfront,centroid,South Boston Waterfront · Z-12
+Z-13,South Boston,centroid,South Boston · Z-13
+Z-14,South Boston,centroid,South Boston · Z-14
+Z-15,South Boston,centroid,South Boston · Z-15
+Z-16,South Boston,centroid,South Boston · Z-16
+Z-17,Dorchester,centroid,Dorchester · Z-17
+Z-18,Dorchester,centroid,Dorchester · Z-18
+Z-19,Dorchester,centroid,Dorchester · Z-19
+Z-20,Dorchester,centroid,Dorchester · Z-20
+Z-21,Dorchester,centroid,Dorchester · Z-21
+Z-22,Dorchester,centroid,Dorchester · Z-22
+Z-23,Dorchester,centroid,Dorchester · Z-23
+Z-24,Dorchester,centroid,Dorchester · Z-24
+Z-25,Dorchester,centroid,Dorchester · Z-25
+Z-26,Dorchester,centroid,Dorchester · Z-26
+Z-4,Charlestown,centroid,Charlestown · Z-4
+Z-5,Charlestown,largest_overlap,Charlestown · Z-5
+Z-6,Charlestown,centroid,Charlestown · Z-6
+Z-7,North End,largest_overlap,North End · Z-7
+Z-8,North End,centroid,North End · Z-8
+Z-9,Downtown,centroid,Downtown · Z-9
