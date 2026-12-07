@@ -1,5 +1,0 @@
-model,in_sample_R2,residual_morans_i,mean_held_out_R2
-Baseline OLS,0.629,0.5445,-0.294
-Spatial Error (systematic component),0.5917,,-1.024
-XGBoost,0.998,,-0.725
-Geographically Weighted Regression,,0.1909,-0.916
