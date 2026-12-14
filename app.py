@@ -236,7 +236,7 @@ valid_canopy = df.dropna(subset=['canopy_pct_2019', 'canopy_pct_2024']).copy()
 
 @st.cache_data
 def load_final_results():
-    path = BASE / 'data' / 'processed' / 'hexagon_results_final.csv'
+    path = BASE / 'data' / 'processed' / 'hexagon_results.csv'
     if not path.exists():
         return None
     result = pd.read_csv(path)
@@ -244,7 +244,7 @@ def load_final_results():
     if result['GRID_ID'].duplicated().any():
         st.error('Duplicate GRID_ID values in final hexagon results.')
         st.stop()
-    for col in ['low_canopy_high_heat_flag', 'has_residents']:
+    for col in ['flag_published_heat', 'flag_model_based', 'has_residents']:
         result[col] = result[col].astype(str).str.lower().eq('true')
     return result
 
@@ -258,14 +258,10 @@ model_summary = load_model_summary()
 
 # Primary screening uses 2024 canopy and the derived full-day July 2019 heat-index average.
 # This simple quartile rule is distinct from the 11-scenario weighted sensitivity screen.
-# Do not reuse low_canopy_high_heat_flag: that column describes the model-based alternative.
+# The Part B output explicitly supplies both screening flags; never recompute them here.
 if final_results is not None:
-    canopy_cutoff = final_results['can_p'].quantile(0.25)
-    published_heat_cutoff = final_results['Mean_HeatIndex_AllDayAvg'].quantile(0.75)
-    final_results['ppt_priority_flag'] = (
-        final_results['can_p'].le(canopy_cutoff)
-        & final_results['Mean_HeatIndex_AllDayAvg'].ge(published_heat_cutoff)
-    )
+    final_results['ppt_priority_flag'] = final_results['flag_published_heat']
+
     flagged = final_results.loc[final_results['ppt_priority_flag']].copy()
     # Stop rather than show a misleading map if source data no longer reproduces the PPT.
     if not (
@@ -273,7 +269,7 @@ if final_results is not None:
         and round(flagged['estimated_population'].sum()) == 68849
         and int(flagged['estimated_population'].ge(50).sum()) == 63
         and round(flagged.loc[flagged['estimated_population'].ge(50), 'estimated_population'].sum()) == 68637
-        and int((final_results['ppt_priority_flag'] & final_results['low_canopy_high_heat_flag']).sum()) == 81
+        and int((final_results['ppt_priority_flag'] & final_results['flag_model_based']).sum()) == 81
     ):
         st.error('The results file does not reproduce the expected screening counts. Please verify the source data.')
         st.stop()
@@ -285,7 +281,11 @@ if final_results is not None:
     if unmatched:
         st.error(f'{len(unmatched)} final result IDs are not in the geographic data.')
         st.stop()
-    df = df.merge(final_results.rename(columns={'GRID_ID': 'hex_id'}),
+    # The 682-row geographic lookup supplies the canonical neighborhood label.
+    # Part B also has a 'neighborhood' column; merging both would create
+    # neighborhood_x/neighborhood_y and break every Folium map tooltip.
+    analysis_results = final_results.drop(columns=['neighborhood'], errors='ignore')
+    df = df.merge(analysis_results.rename(columns={'GRID_ID': 'hex_id'}),
                   on='hex_id', how='left', validate='one_to_one')
     df['in_final_sample'] = df['hex_id'].isin(final_ids)
 else:
@@ -814,6 +814,7 @@ elif page == 'Screening & Decision Support':
                 st.write(f'**Canopy Coverage (2024):** {canopy_value}')
                 st.write(f'**Heat Index (July 2019, full-day average):** {heat_value}')
                 st.write(f'**Estimated Residents:** {population_label}')
+                st.caption('Flagged areas use a simple quartile screen, separate from the weighted score on slide 11.')
             else:
                 st.caption('No area-level CSV record is available for this hexagon; no values have been inferred.')
         with l:

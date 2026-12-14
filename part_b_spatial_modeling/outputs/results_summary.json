@@ -1,0 +1,530 @@
+{
+  "n_hexagons_total": 682,
+  "n_zero_heat_hexagons": 37,
+  "n_valid_heat_hexagons": 645,
+  "n_slivers_removed": 28,
+  "n_modeling_sample": 617,
+  "land_cover_checks": {
+    "base_class_sum_min": 99.99999997999998,
+    "base_class_sum_max": 100.00000002000002,
+    "perv_vs_soft_max_abs_diff": 1.0000022143685783e-08,
+    "imperv_vs_hard_max_abs_diff": 1.0000015038258425e-08
+  },
+  "heat_choice": {
+    "r_canopy_allday": -0.7422366566084445,
+    "r_canopy_3pm": -0.4284558998363045,
+    "moran_i_allday": 0.8715323825165798,
+    "moran_i_3pm": 0.6972150661125986,
+    "min_corr_between_periods": 0.6299067914022365
+  },
+  "moran_i_outcome": 0.8715323825165798,
+  "ols_r2": 0.6290865612331217,
+  "ols_adj_r2": 0.6254382323272178,
+  "ols_aic": 1393.5288663705835,
+  "ols_canopy_coef": -0.04170430594214185,
+  "ols_coefficients": {
+    "const": 88.27850436279874,
+    "can_p": -0.04170430594214185,
+    "grass_p": -0.01459188852543966,
+    "soil_p": 0.05023595375196655,
+    "water_p": -0.016332651277160368,
+    "build_p": 0.011306538769079253,
+    "road_p": 0.01447188933680727
+  },
+  "ols_p_values": {
+    "const": 0.0,
+    "can_p": 3.7840041696708114e-50,
+    "grass_p": 1.6688439243279213e-06,
+    "soil_p": 3.5124314725366604e-09,
+    "water_p": 0.0001465546522381529,
+    "build_p": 0.009242345631940528,
+    "road_p": 1.5578988060078138e-05
+  },
+  "moran_i_ols_residuals": 0.5444936990876379,
+  "moran_p_ols_residuals": 0.001,
+  "sem_lambda": 0.9341767355879722,
+  "sem_canopy_coef": -0.013329755062762641,
+  "sem_coefficients": {
+    "const": 87.63943924234769,
+    "can_p": -0.013329755062762641,
+    "grass_p": -0.005849486402956461,
+    "soil_p": -0.001382411410168649,
+    "water_p": -0.006570479729444523,
+    "build_p": 0.000827378819942659,
+    "road_p": 0.0066405749854880625
+  },
+  "sem_p_values": {
+    "const": 0.0,
+    "can_p": 1.7279300837573148e-12,
+    "grass_p": 0.0035367300428868023,
+    "soil_p": 0.7569591433217903,
+    "water_p": 0.009437549427461066,
+    "build_p": 0.7471015745270846,
+    "road_p": 0.0035432151055394376,
+    "lambda": 0.0
+  },
+  "sem_pseudo_r2": 0.5916962992313599,
+  "sem_aic": 675.5823716141751,
+  "xgb_train_r2": 0.99777723994798,
+  "moran_i_xgb_residuals": 0.14228182788368207,
+  "gwr_bandwidth": 64.0,
+  "gwr_r2": 0.9159957679438944,
+  "gwr_local_r2_min": 0.17566459651247007,
+  "gwr_local_r2_max": 0.9483816641994627,
+  "moran_i_gwr_residuals": 0.1909494134435417,
+  "block_sizes": {
+    "0": 117,
+    "1": 137,
+    "2": 102,
+    "3": 110,
+    "4": 151
+  },
+  "mean_held_out_r2": {
+    "OLS": -0.2936173218678654,
+    "XGBoost": -0.7254681793418033,
+    "GWR": -0.9158868730589115,
+    "SpatialError": -1.0242485439562241
+  },
+  "ols_held_out_r2_by_block": {
+    "0": -2.019346915314479,
+    "1": 0.3811427038534836,
+    "2": -0.029683356910290115,
+    "3": -0.348629113162229,
+    "4": 0.5484300721941873
+  },
+  "total_population_617": 653365.6640598141,
+  "block_neighborhoods": {
+    "0": {
+      "South Boston": 26,
+      "Dorchester": 25,
+      "Harbor Islands": 15,
+      "Roxbury": 11,
+      "South Boston Waterfront": 11
+    },
+    "1": {
+      "Dorchester": 64,
+      "Jamaica Plain": 25,
+      "Mattapan": 25,
+      "Roxbury": 20,
+      "Roslindale": 2
+    },
+    "2": {
+      "Brighton": 41,
+      "Allston": 23,
+      "Jamaica Plain": 14,
+      "Fenway": 10,
+      "Mission Hill": 7
+    },
+    "3": {
+      "East Boston": 72,
+      "Charlestown": 17,
+      "Unassigned": 10,
+      "Downtown": 4,
+      "West End": 3
+    },
+    "4": {
+      "West Roxbury": 66,
+      "Hyde Park": 55,
+      "Roslindale": 22,
+      "Jamaica Plain": 7,
+      "Mattapan": 1
+    }
+  },
+  "quartile_cutoffs": {
+    "canopy_p25": 13.12813048,
+    "published_heat_p75": 88.25296628153335,
+    "predicted_heat_p75": 88.05889653420567
+  },
+  "published_screen": {
+    "n_flagged": 93,
+    "residents": 68848.86200820217,
+    "share_of_all_residents": 0.10537569663578039,
+    "n_with_50_plus_residents": 63,
+    "residents_in_50_plus_areas": 68636.69960545265,
+    "n_under_50_residents": 30,
+    "residents_in_under_50_areas": 212.1624027495127,
+    "top5_neighborhoods": {
+      "South Boston": {
+        "areas": 12,
+        "residents": 11862.399505323414
+      },
+      "East Boston": {
+        "areas": 33,
+        "residents": 10383.728732918564
+      },
+      "North End": {
+        "areas": 3,
+        "residents": 9165.98377208291
+      },
+      "Chinatown": {
+        "areas": 2,
+        "residents": 8064.9123201262955
+      },
+      "Downtown": {
+        "areas": 5,
+        "residents": 6258.200545121141
+      }
+    },
+    "top5_residents": 45735.22487557233,
+    "top5_share": 0.6642843983408725,
+    "top6_areas": [
+      {
+        "GRID_ID": "Y-8",
+        "neighborhood": "North End",
+        "residents": 4502.079083235203
+      },
+      {
+        "GRID_ID": "AB-6",
+        "neighborhood": "East Boston",
+        "residents": 4426.002588889295
+      },
+      {
+        "GRID_ID": "X-11",
+        "neighborhood": "Chinatown",
+        "residents": 4094.717865934471
+      },
+      {
+        "GRID_ID": "W-11",
+        "neighborhood": "Chinatown",
+        "residents": 3970.1944541918247
+      },
+      {
+        "GRID_ID": "Z-14",
+        "neighborhood": "South Boston",
+        "residents": 3430.832387268836
+      },
+      {
+        "GRID_ID": "Y-7",
+        "neighborhood": "North End",
+        "residents": 3215.3162370175805
+      }
+    ],
+    "top6_residents": 23639.142616537214,
+    "top6_share": 0.343348341962733,
+    "residents_by_block": {
+      "0": 39513.08363150969,
+      "1": 49.098141397605936,
+      "2": 4460.080692398071,
+      "3": 24826.599542896816,
+      "4": 0.0
+    },
+    "worst_two_blocks_by_ols": [
+      0,
+      3
+    ],
+    "best_two_blocks_by_ols": [
+      4,
+      1
+    ],
+    "residents_in_worst_two_blocks": 64339.683174406506,
+    "share_in_worst_two_blocks": 0.934506123960938,
+    "share_in_best_two_blocks": 0.0007131293091199782
+  },
+  "model_screen": {
+    "n_flagged": 116,
+    "residents": 91873.23961179689,
+    "residents_by_block": {
+      "0": 42379.36977351984,
+      "1": 563.367534945197,
+      "2": 22943.071052654148,
+      "3": 25987.431250677728,
+      "4": 0.0
+    },
+    "share_in_best_two_blocks": 0.006132009030329852
+  },
+  "screen_overlap": {
+    "published_in_model": 81
+  },
+  "low_population_flagged_areas": {
+    "n": 19,
+    "neighborhoods": {
+      "East Boston": 19
+    },
+    "n_canopy_under_1pct": 16,
+    "n_road_cover_20pct_or_more": 18,
+    "road_cover_range_among_those": [
+      22.00724122,
+      88.51708106999999
+    ],
+    "median_canopy": 0.03595683,
+    "median_road_cover": 53.16132963,
+    "citywide_median_canopy": 23.93530411,
+    "citywide_median_road_cover": 13.43544129
+  },
+  "check_645_base": {
+    "base": 645,
+    "n_flagged": 90,
+    "in_both": 87,
+    "only_on_645": 3,
+    "only_in_617_list": 6
+  },
+  "canopy_2019_check": {
+    "r2": 0.6543967449786283,
+    "coef": -0.043058946011993296
+  },
+  "canopy_change": {
+    "period_2014_2019": {
+      "mean_canopy_start": 25.116966487178598,
+      "mean_canopy_end": 25.427408978744637,
+      "change_p25": -0.6118006115465,
+      "change_median": 0.20460348181600002,
+      "change_p75": 1.0644520055625,
+      "change_min": -11.114453432,
+      "change_max": 28.6995367367,
+      "relative_change_max_pct": 4758.22596807
+    },
+    "period_2019_2024": {
+      "mean_canopy_start": 25.522911124956018,
+      "mean_canopy_end": 26.220864933680353,
+      "change_p25": -0.27685957249999904,
+      "change_median": 0.43724704499999767,
+      "change_p75": 1.5385624125000015,
+      "max_abs_diff_vs_file_change_field": 1.000001481621382e-08
+    },
+    "canopy_2019_discrepancy_definition": "2019 canopy % in the 2014-2019 canopy file (CC_2019) versus the start-of-period canopy % in the 2019-2024 land cover file (treecano_2)",
+    "n_canopy_2019_discrepancy_over_10pp": 3,
+    "n_declined_in_both_periods_any_negative_change": 108
+  },
+  "verification": [
+    {
+      "check": "n_hexagons_total",
+      "expected": 682,
+      "got": 682.0,
+      "status": "OK"
+    },
+    {
+      "check": "n_zero_heat_hexagons",
+      "expected": 37,
+      "got": 37.0,
+      "status": "OK"
+    },
+    {
+      "check": "n_valid_heat_hexagons",
+      "expected": 645,
+      "got": 645.0,
+      "status": "OK"
+    },
+    {
+      "check": "n_modeling_sample",
+      "expected": 617,
+      "got": 617.0,
+      "status": "OK"
+    },
+    {
+      "check": "ols_r2",
+      "expected": 0.629,
+      "got": 0.6291,
+      "status": "OK"
+    },
+    {
+      "check": "ols_canopy_coef",
+      "expected": -0.0417,
+      "got": -0.0417,
+      "status": "OK"
+    },
+    {
+      "check": "ols_aic",
+      "expected": 1394,
+      "got": 1393.5289,
+      "status": "OK"
+    },
+    {
+      "check": "moran_i_outcome",
+      "expected": 0.872,
+      "got": 0.8715,
+      "status": "OK"
+    },
+    {
+      "check": "moran_i_ols_residuals",
+      "expected": 0.5445,
+      "got": 0.5445,
+      "status": "OK"
+    },
+    {
+      "check": "sem_lambda",
+      "expected": 0.934,
+      "got": 0.9342,
+      "status": "OK"
+    },
+    {
+      "check": "sem_canopy_coef",
+      "expected": -0.0133,
+      "got": -0.0133,
+      "status": "OK"
+    },
+    {
+      "check": "sem_pseudo_r2",
+      "expected": 0.5917,
+      "got": 0.5917,
+      "status": "OK"
+    },
+    {
+      "check": "sem_aic",
+      "expected": 675.6,
+      "got": 675.5824,
+      "status": "OK"
+    },
+    {
+      "check": "xgb_train_r2",
+      "expected": 0.998,
+      "got": 0.9978,
+      "status": "OK"
+    },
+    {
+      "check": "moran_i_xgb_residuals",
+      "expected": 0.1423,
+      "got": 0.1423,
+      "status": "OK"
+    },
+    {
+      "check": "gwr_bandwidth",
+      "expected": 64,
+      "got": 64.0,
+      "status": "OK"
+    },
+    {
+      "check": "moran_i_gwr_residuals",
+      "expected": 0.1909,
+      "got": 0.1909,
+      "status": "OK"
+    },
+    {
+      "check": "gwr_local_r2_min",
+      "expected": 0.176,
+      "got": 0.1757,
+      "status": "OK"
+    },
+    {
+      "check": "gwr_local_r2_max",
+      "expected": 0.948,
+      "got": 0.9484,
+      "status": "OK"
+    },
+    {
+      "check": "mean_held_out_r2.OLS",
+      "expected": -0.294,
+      "got": -0.2936,
+      "status": "OK"
+    },
+    {
+      "check": "mean_held_out_r2.XGBoost",
+      "expected": -0.725,
+      "got": -0.7255,
+      "status": "OK"
+    },
+    {
+      "check": "mean_held_out_r2.GWR",
+      "expected": -0.916,
+      "got": -0.9159,
+      "status": "OK"
+    },
+    {
+      "check": "mean_held_out_r2.SpatialError",
+      "expected": -1.024,
+      "got": -1.0242,
+      "status": "OK"
+    },
+    {
+      "check": "total_population_617",
+      "expected": 653366,
+      "got": 653365.6641,
+      "status": "OK"
+    },
+    {
+      "check": "published_screen.n_flagged",
+      "expected": 93,
+      "got": 93.0,
+      "status": "OK"
+    },
+    {
+      "check": "published_screen.residents",
+      "expected": 68849,
+      "got": 68848.862,
+      "status": "OK"
+    },
+    {
+      "check": "published_screen.n_with_50_plus_residents",
+      "expected": 63,
+      "got": 63.0,
+      "status": "OK"
+    },
+    {
+      "check": "published_screen.residents_in_50_plus_areas",
+      "expected": 68637,
+      "got": 68636.6996,
+      "status": "OK"
+    },
+    {
+      "check": "model_screen.n_flagged",
+      "expected": 116,
+      "got": 116.0,
+      "status": "OK"
+    },
+    {
+      "check": "model_screen.residents",
+      "expected": 91873,
+      "got": 91873.2396,
+      "status": "OK"
+    },
+    {
+      "check": "screen_overlap.published_in_model",
+      "expected": 81,
+      "got": 81.0,
+      "status": "OK"
+    },
+    {
+      "check": "check_645_base.n_flagged",
+      "expected": 90,
+      "got": 90.0,
+      "status": "OK"
+    },
+    {
+      "check": "check_645_base.in_both",
+      "expected": 87,
+      "got": 87.0,
+      "status": "OK"
+    },
+    {
+      "check": "canopy_2019_check.r2",
+      "expected": 0.654,
+      "got": 0.6544,
+      "status": "OK"
+    },
+    {
+      "check": "canopy_2019_check.coef",
+      "expected": -0.0431,
+      "got": -0.0431,
+      "status": "OK"
+    },
+    {
+      "check": "heat_choice.r_canopy_allday",
+      "expected": -0.742,
+      "got": -0.7422,
+      "status": "OK"
+    },
+    {
+      "check": "heat_choice.r_canopy_3pm",
+      "expected": -0.428,
+      "got": -0.4285,
+      "status": "OK"
+    }
+  ],
+  "run": {
+    "seconds": 25.0,
+    "seed": 42,
+    "python": "3.13.18",
+    "packages": {
+      "geopandas": "1.2.1",
+      "libpysal": "4.14.1",
+      "esda": "2.9.0",
+      "spreg": "1.9.0",
+      "mgwr": "2.2.1",
+      "xgboost": "3.4.1",
+      "shap": "0.54.1",
+      "statsmodels": "0.15.0",
+      "sklearn": "1.6.1",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6"
+    }
+  }
+}
