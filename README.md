@@ -37,7 +37,7 @@ Five neighborhoods hold 66% of the residents in priority areas: South Boston, Ea
 |---|---|---|
 | `app.py`, `requirements.txt`, `data/processed/`, `*.html` | Five-page Streamlit dashboard, processed data and pre-built maps | Kai-Hsiang Lin |
 | `Part_A_Data_Provenance_and_Audit/` | Notebook, source data, data audit | Andre Shirevani Harandi |
-| `part_b_spatial_modeling/` | Modeling and validation script, inputs, outputs, figures | Abhijit Bajrang More |
+| `Part_B_Spatial_Modeling_and_Validation/` | Modeling and validation script, inputs, outputs, figures | Abhijit Bajrang More |
 | `Part_C_Canopy_Change_and_Screening/` | Canopy change, clustering test, weighted screening | Sayuja Appasaheb Kute |
 | `docs/` | Final sponsor report and presentation | Team |
 
@@ -69,11 +69,11 @@ Run the parts in this order. Parts A, B and C each work on their own included da
 | Step | Folder | Command | Notes |
 |---|---|---|---|
 | 1 | `Part_A_Data_Provenance_and_Audit/` | Open `Part_A_Data_Audit_and_Preparation.ipynb` and run all cells | Data audit, 37 hexagons with missing heat data |
-| 2 | `part_b_spatial_modeling/` | `python run_part_b.py` | Slowest step. Writes `outputs/hexagon_results.csv`, which the dashboard reads |
+| 2 | `Part_B_Spatial_Modeling_and_Validation/` | `python run_part_b.py` | Slowest step. Writes `outputs/hexagon_results.csv`, which the dashboard reads |
 | 3 | `Part_C_Canopy_Change_and_Screening/` | `python run_part_c.py` | Prints results to the terminal |
 | 4 | repo root | `streamlit run app.py` | Dashboard |
 
-To update the dashboard with a fresh Part B run, copy `part_b_spatial_modeling/outputs/hexagon_results.csv` to `data/processed/hexagon_results.csv`.
+To update the dashboard with a fresh Part B run, copy `Part_B_Spatial_Modeling_and_Validation/outputs/hexagon_results.csv` to `data/processed/hexagon_results.csv`.
 
 ## Methods in brief
 
