@@ -22,6 +22,10 @@ This folder rebuilds every Part B number in the final report from the input data
 |---|---|
 | `run_part_b.py` | The full analysis in one script |
 | `requirements.txt` | Python packages needed |
+| `requirements.lock.txt` | Exact package versions used by the Docker image and CI |
+| `requirements-dev.txt` | Test dependency (pytest) |
+| `Dockerfile` | Builds the container that runs the full pipeline |
+| `tests/` | Reproducibility tests |
 | `colab_save_session_data.py` | Helper used once to save the exact input layers from the original Colab session |
 | `data/raw/` | The six input files (see Inputs) |
 | `outputs/` | Results written by the script |
@@ -52,6 +56,32 @@ The script uses relative paths only and fixed random seeds (seed 42). Options:
 Warnings about disconnected spatial weights, the spatial error optimizer and SHAP sampling are expected and do not affect the results.
 
 When the run finishes, it prints a reference check. Each headline number is compared with the first full Colab run and marked as matching or different. All 37 values matched in the submitted run.
+
+## Run with Docker
+
+Requires Docker. From this folder:
+
+```
+docker build -t heat-part-b .
+mkdir -p .scratch_outputs
+docker run --rm \
+  -v "$PWD/data:/app/data" \
+  -v "$PWD/.scratch_outputs:/app/outputs" \
+  heat-part-b
+```
+
+The image uses Python 3.13 and installs the exact package versions pinned in `requirements.lock.txt`. The run ends with `Reference check: 37 of 37 values match the first Colab run.` Pass the options described above after the image name, for example `heat-part-b --gwr-bandwidth 64 --skip-shap`.
+
+Writing to a scratch folder leaves the committed `outputs/` untouched. Regenerated outputs match the committed ones to rounding: values differ only in the last digits because numerical libraries differ between Colab and Linux, so do not commit regenerated outputs.
+
+## Tests
+
+```
+pip install -r requirements.lock.txt -r requirements-dev.txt
+pytest -q
+```
+
+The tests run the full pipeline in a temporary copy of this folder and check that it exits cleanly, that the reference check reports 37 of 37, that the model performance table matches the report to three decimals, that no model beats the regional-average baseline in blocked validation, and that `hexagon_results.csv` has 617 rows and 15 columns. GitHub Actions runs the tests and builds the Docker image on every push that touches this folder. The tests have been run in Docker and in GitHub Actions on Linux.
 
 ## Execution order
 
