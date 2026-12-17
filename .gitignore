@@ -4,3 +4,5 @@
 __pycache__/
 .venv/
 *.pyc
+.scratch_compare/
+.scratch_outputs/
